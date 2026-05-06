@@ -3,7 +3,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
  */
 package pemogramanlanjut3;
-
+import javax.swing.JOptionPane;
 /**
  *
  * @author macbookprom12020
@@ -23,6 +23,15 @@ public class PemogramanLanjut3 {
 
     public static double luasLingkaran(double jariJari) {
         return Math.PI * Math.pow(jariJari, 2);
+         }
+
+    public static void main(String[] args) {
+        String pStr = JOptionPane.showInputDialog("Masukkan Panjang Persegi Panjang:");
+        String lStr = JOptionPane.showInputDialog("Masukkan Lebar Persegi Panjang:");
+        double p = Double.parseDouble(pStr);
+        double l = Double.parseDouble(lStr);
+        double hasilPP = luasPersegiPanjang(p, l);
+
     }
     
 }
