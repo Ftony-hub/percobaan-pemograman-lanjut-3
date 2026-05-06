@@ -49,10 +49,11 @@ public class PemogramanLanjut3 {
             "3. Lingkaran: %.2f", 
             hasilPP, hasilSgt, hasilLkr );
         
-
-
+        JOptionPane.showMessageDialog(null, pesan);
         
-
+        System.exit(0);
+        
+        
     }
     
 }
