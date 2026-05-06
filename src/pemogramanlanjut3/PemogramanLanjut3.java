@@ -15,6 +15,10 @@ public class PemogramanLanjut3 {
      */
     public static double luasPersegiPanjang(double panjang, double lebar) {
         return panjang * lebar;
+        }
+
+    public static double luasSegitiga(double alas, double tinggi) {
+        return 0.5 * alas * tinggi;
     }
     
 }
