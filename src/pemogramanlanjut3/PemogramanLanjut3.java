@@ -19,6 +19,10 @@ public class PemogramanLanjut3 {
 
     public static double luasSegitiga(double alas, double tinggi) {
         return 0.5 * alas * tinggi;
+        }
+
+    public static double luasLingkaran(double jariJari) {
+        return Math.PI * Math.pow(jariJari, 2);
     }
     
 }
