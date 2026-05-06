@@ -1,0 +1,20 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package pemogramanlanjut3;
+
+/**
+ *
+ * @author macbookprom12020
+ */
+public class PemogramanLanjut3 {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static double luasPersegiPanjang(double panjang, double lebar) {
+        return panjang * lebar;
+    }
+    
+}
