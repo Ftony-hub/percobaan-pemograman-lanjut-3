@@ -41,6 +41,14 @@ public class PemogramanLanjut3 {
         String rStr = JOptionPane.showInputDialog("Masukkan Jari-jari Lingkaran:");
         double r = Double.parseDouble(rStr);
         double hasilLkr = luasLingkaran(r);
+        
+        String pesan = String.format(
+            "Hasil Perhitungan Luas:\n" +
+            "1. Persegi Panjang: %.1f\n" +
+            "2. Segitiga: %.1f\n" +
+            "3. Lingkaran: %.2f", 
+            hasilPP, hasilSgt, hasilLkr );
+        
 
 
         
