@@ -31,6 +31,14 @@ public class PemogramanLanjut3 {
         double p = Double.parseDouble(pStr);
         double l = Double.parseDouble(lStr);
         double hasilPP = luasPersegiPanjang(p, l);
+        
+        String aStr = JOptionPane.showInputDialog("Masukkan Alas Segitiga:");
+        String tStr = JOptionPane.showInputDialog("Masukkan Tinggi Segitiga:");
+        double a = Double.parseDouble(aStr);
+        double t = Double.parseDouble(tStr);
+        double hasilSgt = luasSegitiga(a, t);
+
+        
 
     }
     
