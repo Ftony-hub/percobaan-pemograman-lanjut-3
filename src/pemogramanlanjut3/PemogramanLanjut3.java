@@ -37,6 +37,11 @@ public class PemogramanLanjut3 {
         double a = Double.parseDouble(aStr);
         double t = Double.parseDouble(tStr);
         double hasilSgt = luasSegitiga(a, t);
+        
+        String rStr = JOptionPane.showInputDialog("Masukkan Jari-jari Lingkaran:");
+        double r = Double.parseDouble(rStr);
+        double hasilLkr = luasLingkaran(r);
+
 
         
 
